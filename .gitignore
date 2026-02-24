@@ -35,6 +35,11 @@ tmp/
 *.sln
 *.sw?
 
+# --- Textos e Documentos ---
+*.pdf
+*.md
+*.docx
+
 # --- Sistema Operacional ---
 .DS_Store
 Thumbs.db
